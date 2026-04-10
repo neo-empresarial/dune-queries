@@ -2890,6 +2890,22 @@ query_ids:
     category: metrics/volume/pool
   - id: 6773629
     category: support/composed
+  - id: 6972301
+    category: neo/reclamm/metrics/tvl
+  - id: 6952968
+    category: neo/reclamm/metrics/volume
+  - id: 6952970
+    category: neo/reclamm/metrics/volume
+  - id: 6952924
+    category: neo/reclamm/metrics/fees
+  - id: 6952926
+    category: neo/reclamm/metrics/fees
+  - id: 6973083
+    category: neo/reclamm/analysis/comparisons
+  - id: 6974543
+    category: neo/reclamm/metrics/pool
+  - id: 6974641
+    category: neo/reclamm/metrics/pool
 
   # --- Balancer core (Phase 2: Discovery) ---
   #
